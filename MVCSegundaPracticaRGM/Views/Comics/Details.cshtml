@@ -1,0 +1,13 @@
+﻿@model Comic
+
+<h1>Detalles Comic</h1>
+
+<a asp-controller="Comics" asp-action="Index">Back To List</a>
+
+<ul class="list-group">
+    <li class="list-group-item">@Model.Nombre</li>
+    <li class="list-group-item">@Model.Descripcion</li>
+    <li class="list-group-item">
+        <img src="@Model.Imagen" style="height: 300px; width: auto" />
+    </li>
+</ul>
